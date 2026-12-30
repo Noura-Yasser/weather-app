@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الطقس</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="weather-app">
+        <!--حقل البحث و زر البحث-->
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="اكتب اسم المدينة (مثلاً London أو Gaza او Tokyo...)">
+            <button id="searchBtn">بحث</button>
+        </div>
+
+        <!--رسالة الخطأ-->
+        <div id="errorMsg" class="error-msg"></div>
+
+        <!--حالة التحميل-->
+        <div id="loading" class="loading hidden">جاري التحميل ...</div>
+
+        <!--عرض الطقس-->
+        <div id="weatherResult" class="weather-result hidden">
+            <div class="weather-header">
+                <h2 id="cityName"></h2>
+                <img id="weatherIcon" src="" alt="أيقونة الطقس">
+            </div>
+            <div class="weather-main">
+                <span id="temperature"></span>
+                <span id="description"></span>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <span class="label">درجة الحرارة المحسوسة</span>
+                    <span id="feelsLike"></span>
+                </div>
+                <div class="detail">
+                    <span class="label">الرطوبة</span>
+                    <span id="humidity"></span>
+                </div>
+                <div class="detail">
+                    <span class="label">سرعة الرياح</span>
+                    <span id="windSpeed"></span>
+                </div>
+            </div>
+        </div>
+
+        <!--عمليات البحث الأخيرة-->
+        <div class="search-history">
+            <h3>عمليات البحث الأخيرة</h3>
+            <div id="historyList" class="history-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
